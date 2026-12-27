@@ -10,7 +10,7 @@ Chat local en español para Mac con Apple Silicon y macOS 26 o posterior.
 2. Cierra NEXUS si estaba abierto. Arrastra la aplicación a **Aplicaciones**.
 3. Expulsa la imagen de disco y abre NEXUS desde Aplicaciones.
 
-La serie Genesis se distribuye con firma local de desarrollo, sin Developer ID ni notarización de Apple. macOS puede impedir la apertura de la descarga.
+NEXUS se distribuye con firma local de desarrollo, sin Developer ID ni notarización de Apple. macOS puede impedir la apertura de la descarga.
 
 ## Empezar
 
@@ -21,6 +21,12 @@ Abre el selector de modelos para usar el modelo de Apple si está disponible o a
 - Consulta el límite de contexto bajo el mensaje y los tokens por segundo junto a la respuesta.
 
 El chat se procesa en el Mac. El historial local incluye el texto de los documentos y copias reducidas de las fotos. El chat temporal descarta sus mensajes al salir. Solo las consultas al catálogo y al canal de actualizaciones necesitan conexión.
+
+## Editar y comparar con Dialogue
+
+En la versión 0.2.0, pulsa **Editar** en tu pregunta o **Regenerar** en la respuesta para abrir otra versión. Si eliges otra IA antes de regenerar, podrás contrastar ambas respuestas. **Nueva rama** permite continuar a partir de un mensaje anterior.
+
+Pulsa **⇧⌘B** para abrir el árbol, renombrar las ramas y compararlas en dos columnas. Cada IA solo recibe el recorrido activo. Los borradores duran hasta que cierras la app. Los chats de Genesis aparecen en la rama Principal.
 
 ## Actualizar
 
