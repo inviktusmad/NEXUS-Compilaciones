@@ -24,7 +24,9 @@ El chat se procesa en el Mac. El historial local incluye el texto de los documen
 
 ## Editar y comparar con Dialogue
 
-En la versión 0.2.0, pulsa **Editar** en tu pregunta o **Regenerar** en la respuesta para abrir otra versión. Si eliges otra IA antes de regenerar, podrás contrastar ambas respuestas. **Nueva rama** permite continuar a partir de un mensaje anterior.
+Estas opciones requieren NEXUS 0.2.0 o posterior. Consulta la versión disponible en [Publicaciones](https://github.com/inviktusmad/NEXUS-Compilaciones/releases/latest). Genesis 0.1.2 conserva el chat lineal.
+
+En Dialogue, pulsa **Editar** en tu pregunta o **Regenerar** en la respuesta para abrir otra versión. Si eliges otra IA antes de regenerar, podrás contrastar ambas respuestas. **Nueva rama** permite continuar a partir de un mensaje anterior.
 
 Pulsa **⇧⌘B** para abrir el árbol, renombrar las ramas y compararlas en dos columnas. Cada IA solo recibe el recorrido activo. Los borradores duran hasta que cierras la app. Los chats de Genesis aparecen en la rama Principal.
 
