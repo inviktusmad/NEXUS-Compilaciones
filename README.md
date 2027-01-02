@@ -1,6 +1,13 @@
-# NEXUS para macOS
+# Nexus y Axis para macOS
 
-Chat local en español para Mac con Apple Silicon y macOS 26 o posterior.
+Elige la aplicación que quieres instalar en tu Mac con Apple Silicon. Abre su versión y descarga el DMG que lleva su nombre.
+
+| Aplicación | Versión de referencia | Instalador |
+| --- | --- | --- |
+| Nexus · Chat local en español | [Nexus 0.7.6 · Compilación 032](https://github.com/inviktusmad/NEXUS-Compilaciones/releases/tag/v0.7.6) | `NEXUS-0.7.6.dmg` |
+| Axis | [Axis 0.7.5b · Compilación 032](https://github.com/inviktusmad/NEXUS-Compilaciones/releases/tag/axis-v0.7.5b) | `Axis-0.7.5b.dmg` |
+
+Cada aplicación tiene su propio actualizador. Para instalar Nexus necesitas macOS 26 o posterior. Las instrucciones siguientes corresponden a Nexus.
 
 [**Ver instaladores y actualizaciones**](https://github.com/inviktusmad/NEXUS-Compilaciones/releases)
 
